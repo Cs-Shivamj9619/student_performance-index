@@ -12,7 +12,7 @@ import joblib
 import pandas as pd
 
 # Load trained model
-model = joblib.load("student_model.pkl")
+model = joblib.load("student_index.pkl")
 
 st.title("🎓 Student Performance Predictor")
 
